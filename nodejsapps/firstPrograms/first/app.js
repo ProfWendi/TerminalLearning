@@ -4,7 +4,7 @@ const http = require("http");
 const port = 3000, 
       hostname = "localhost";
 
-const server = createServer(function(req, res) {
+const server = http.createServer(function(req, res) {
     // code to execute when a request comes in
     
     console.log("Received an incoming request.");
